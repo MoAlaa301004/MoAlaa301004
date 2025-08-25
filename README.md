@@ -1,7 +1,7 @@
-# <img src="https://raw.githubusercontent.com/TheDudeThatCode/TheDudeThatCode/master/Assets/Hi.gif" width="29px"> Hello World! I'm Mohamed Alaa
+# <img src="https://raw.githubusercontent.com/TheDudeThatCode/TheDudeThatCode/master/Assets/Hi.gif" width="29px"> Hello! I'm Mohamed Alaa
 
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=8be9fd&center=true&vCenter=true&width=435&lines=AI+Student+%7C+Machine+Learning;Data+Science;Data+Analysis" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=8be9fd&center=true&vCenter=true&width=435&lines=AI+Student+%7C+Data+Science;Data+Analysis" alt="Typing SVG" />
 </div>
 
 <p align="center">

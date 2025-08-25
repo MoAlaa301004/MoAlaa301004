@@ -88,6 +88,16 @@ I enjoy turning data into insights and building AI solutions that solve real-wor
 
 ---
 
+### ✈️ [Your Ultimate Machine Learning Toolkit](https://github.com/MoAlaa301004/MLAlgoHub-GUI.git)  
+- Applied data preprocessing, feature engineering, and regression models.  
+- *Technologies:* Python, Pandas, Sklearn, Matplotlib
+- GUI : customtkinter
+
+[![Repo](https://img.shields.io/badge/GitHub-Repo-black?style=for-the-badge&logo=github)](https://github.com/MoAlaa301004/MLAlgoHub-GUI.git)
+
+
+---
+
 ## 🧠 Currently Learning
 - Deep Learning fundamentals with TensorFlow & PyTorch  
 - Advanced database optimization & query tuning  
